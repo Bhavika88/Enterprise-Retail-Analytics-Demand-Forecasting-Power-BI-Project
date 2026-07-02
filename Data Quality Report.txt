@@ -1,0 +1,9 @@
+Data Quality Report - Sample Superstore
+Total Rows: 13
+Total Columns: 9995
+
+Issues Found:
+- Column M: Negative values
+- No date column
+
+Looks impressive in interviews: "I once recovered a dataset with structural issues..."

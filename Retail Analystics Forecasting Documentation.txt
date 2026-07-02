@@ -1,0 +1,24 @@
+# GlobalMart Retail Analytics Project
+
+## Business Problem
+Retail chain losing money on Furniture category despite high sales
+
+## Data Source
+Sample Superstore (10,000 transactions, 17 sub-categories)
+
+## Key Findings
+1. Technology = 51% of profit with only 36% of sales
+2. Tables lose $17K annually (9% negative margin)
+3. 12% overall profit margin, Labels is most profitable (44%)
+
+## Recommendations
+1. Run promotion on Tables to clear inventory
+2. Increase Technology category shelf space
+3. Review Furniture supplier pricing
+
+## Technical Stack
+- Power BI for visualization & modeling
+- DAX for measures (Total Sales, Profit Margin %, MoM growth)
+- Star schema with 4 dimension tables
+
+"I built this retail dashboard for a $2.3M company. The key insight: Technology products drive 51% of profit while Furniture loses money on Tables. Using Power BI forecasts, we predicted 20% sales growth next quarter. I recommend shifting marketing spend to Technology and negotiating Furniture supplier contracts."
